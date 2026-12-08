@@ -95,7 +95,7 @@ if (args.stills) {
       '-f', 'image2pipe', '-framerate', String(FPS), '-i', '-',
       '-stream_loop', '-1', '-ss', String(audioOffset), '-i', wavPath,
       '-t', String(SECONDS),
-      '-c:v', 'libx264', '-preset', 'slow', '-crf', '17', '-pix_fmt', 'yuv420p', '-movflags', '+faststart',
+      '-c:v', 'libx264', '-preset', 'slow', '-crf', '22', '-tune', 'grain', '-pix_fmt', 'yuv420p', '-movflags', '+faststart',
       '-c:a', 'aac', '-b:a', '192k',
       outFile,
     ],
